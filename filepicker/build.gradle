@@ -25,6 +25,7 @@ ext {
 }
 
 android {
+    enableKotlin = false
     compileSdkVersion 36
     buildToolsVersion = '36.0.0'
     namespace = 'com.github.angads25.filepicker'
