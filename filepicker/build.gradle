@@ -27,7 +27,7 @@ ext {
 android {
     compileSdkVersion 36
     buildToolsVersion = '36.0.0'
-    namespace 'com.github.angads25.filepicker'
+    namespace = 'com.github.angads25.filepicker'
 
     defaultConfig {
         minSdkVersion 14
@@ -47,7 +47,7 @@ android {
         }
     }
     lintOptions {
-        abortOnError false
+        abortOnError = false
     }
     compileOptions {
         sourceCompatibility = 17
@@ -55,7 +55,7 @@ android {
     }
 
     buildFeatures {
-        buildConfig true
+        buildConfig = true
     }
 
 }
